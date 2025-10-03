@@ -73,6 +73,19 @@ header {
       }
     }
 
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .menu,
+    .search {
+      background-color: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
     @media (width >= 64rem) {
       .menu {
         display: none;
