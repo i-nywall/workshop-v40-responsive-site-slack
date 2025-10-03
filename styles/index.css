@@ -22,5 +22,11 @@ header {
     img {
       width: 95px;
     }
+    
+    @media (width >= 64rem) {
+      .menu {
+        display: none;
+      }
+    }
   }
 }
