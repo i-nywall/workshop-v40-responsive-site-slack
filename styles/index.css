@@ -5,3 +5,18 @@
 body {
   background-color: var(--color-base);
 }
+
+header {
+  display: flex;
+  justify-content: center;
+  /* TODO: Probably not needed later */
+  background-color: purple;
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1230px;
+    width: 100%;
+  }
+}
