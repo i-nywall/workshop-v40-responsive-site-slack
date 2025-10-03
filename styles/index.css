@@ -1,10 +1,12 @@
 :root {
   --color-base: #fff;
   --color-purple: #611f69;
+  --color-text: #fff;
 }
 
 body {
   background-color: var(--color-base);
+  color: var(--color-text);
 }
 
 header {
@@ -20,8 +22,18 @@ header {
     max-width: 1230px;
     width: 100%;
 
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
     img {
       width: 95px;
+    }
+
+    .links {
+      display: none;
     }
 
     .sales,
@@ -52,6 +64,12 @@ header {
     @media (width >= 64rem) {
       .menu {
         display: none;
+      }
+
+      .links {
+        display: flex;
+        list-style: none;
+        gap: 1rem;
       }
 
       .sales,
